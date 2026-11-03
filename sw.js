@@ -6,7 +6,7 @@
  *  - menu API responses are cached as a fallback for offline use
  */
 
-const CACHE_VERSION = "sofrabity-v2";
+const CACHE_VERSION = "sofrabity-v4";
 const CACHE = CACHE_VERSION;
 
 const SHELL_FILES = [
