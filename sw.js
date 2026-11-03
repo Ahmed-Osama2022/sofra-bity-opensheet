@@ -6,7 +6,7 @@
  *  - menu API responses are cached as a fallback for offline use
  */
 
-const CACHE_VERSION = 'sarashaus-v1';
+const CACHE_VERSION = 'sarashaus-v5';
 const CACHE = CACHE_VERSION;
 
 const SHELL_FILES = [
