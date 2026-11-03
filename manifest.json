@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Sara's Haus",
-  "short_name": "Sara's Haus",
-  "description": "Handmade décor and gifts by Sara's Haus — browse the collection and order via WhatsApp.",
+  "name": "Sofra Bity — سفرة بيتي",
+  "short_name": "سفرة بيتي",
+  "description": "سفرة بيتي — كاترينج ومطعم يقدم أطباق منزلية شهية. تصفح المنيو واطلب أطباقك المفضلة عبر واتساب.",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./index.html",
@@ -10,9 +10,9 @@
   "display": "standalone",
   "display_override": ["standalone", "minimal-ui"],
   "orientation": "portrait",
-  "background_color": "#FBF4F7",
-  "theme_color": "#5C2A3A",
-  "categories": ["shopping", "lifestyle"],
+  "background_color": "#FAF7F1",
+  "theme_color": "#9A172B",
+  "categories": ["food", "shopping", "lifestyle"],
   "prefer_related_applications": false,
   "icons": [
     {

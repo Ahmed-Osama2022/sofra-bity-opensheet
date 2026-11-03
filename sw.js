@@ -1,4 +1,4 @@
-/* Sara's Haus — service worker
+/* Sofra Bity (سفرة بيتي) — service worker
  * Makes the app installable and usable offline:
  *  - app shell (HTML/CSS/JS/icons) is precached on install
  *  - same-origin files are refreshed network-first, with the cache as
@@ -6,7 +6,7 @@
  *  - menu API responses are cached as a fallback for offline use
  */
 
-const CACHE_VERSION = 'sarashaus-v5';
+const CACHE_VERSION = 'sofrabity-v1';
 const CACHE = CACHE_VERSION;
 
 const SHELL_FILES = [

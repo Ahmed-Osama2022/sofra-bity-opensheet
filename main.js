@@ -54,7 +54,7 @@ function applyPhoneNumbers(call, whatsapp) {
 applyPhoneNumbers(FALLBACK_PHONE, FALLBACK_PHONE);
 
 // ── PWA: service worker + install prompt ─────────────────────────────────
-const INSTALL_DISMISS_KEY = 'sarashaus_install_dismissed_at';
+const INSTALL_DISMISS_KEY = 'sofrabity_install_dismissed_at';
 const INSTALL_DISMISS_MS = 7 * 24 * 60 * 60 * 1000; // 7 days
 
 let deferredInstallPrompt = null;

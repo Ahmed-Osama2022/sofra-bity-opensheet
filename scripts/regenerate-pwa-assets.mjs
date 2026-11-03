@@ -6,7 +6,7 @@
  * Usage:
  *   node scripts/regenerate-pwa-assets.mjs
  *   node scripts/regenerate-pwa-assets.mjs --logo assets/brand-logo.png
- *   node scripts/regenerate-pwa-assets.mjs --bg "#FDECF2"
+ *   node scripts/regenerate-pwa-assets.mjs --bg "#FAF7F1"
  *   node scripts/regenerate-pwa-assets.mjs --no-cache-bump
  *
  * Requires ImageMagick (`magick` or `convert`).
@@ -85,14 +85,14 @@ function toHex(pixel) {
 
 function detectBackground() {
     if (bgArg) {
-        if (!/^#[0-9a-f]{6}$/i.test(bgArg)) fail(`--bg must be a hex colour like "#FDECF2" (got ${bgArg})`);
+        if (!/^#[0-9a-f]{6}$/i.test(bgArg)) fail(`--bg must be a hex colour like "#FAF7F1" (got ${bgArg})`);
         return bgArg.toUpperCase();
     }
     try {
         const pixel = run([LOGO, '-format', '%[pixel:p{0,0}]', 'info:']).toString().trim();
-        return toHex(pixel) || '#FDECF2';
+        return toHex(pixel) || '#FAF7F1';
     } catch {
-        return '#FDECF2';
+        return '#FAF7F1';
     }
 }
 
@@ -142,7 +142,7 @@ function favicon(out) {
 }
 
 // ── generate ───────────────────────────────────────────────────────────────
-console.log(`\nSara's Haus — regenerating PWA assets`);
+console.log(`\nSofra Bity (سفرة بيتي) — regenerating PWA assets`);
 console.log(`  logo : ${LOGO}`);
 console.log(`  bg   : ${BG}`);
 
