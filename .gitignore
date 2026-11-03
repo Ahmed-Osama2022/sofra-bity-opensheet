@@ -1,0 +1,13 @@
+/*.xlsx
+/sheet-format/
+/sheet-format/*
+
+# local secrets / generated files
+.env
+config.js
+/public/
+node_modules/
+
+# Fetched data
+/assets/fetched-images/
+/assets/fetched-images/*

@@ -1,0 +1,11 @@
+{
+  "name": "opensheet-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-config.mjs",
+    "preview": "node scripts/preview.mjs",
+    "pwa:assets": "node scripts/regenerate-pwa-assets.mjs"
+  }
+}

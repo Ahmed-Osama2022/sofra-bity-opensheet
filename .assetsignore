@@ -1,0 +1,14 @@
+# Never upload these to hosting (Cloudflare Workers static assets).
+.env
+.env.*
+.git
+.gitignore
+scripts
+sheet-format
+public
+node_modules
+package.json
+package-lock.json
+*.md
+*.xlsx
+*.csv
